@@ -44,3 +44,49 @@
 .teacher-api-url { max-width:210px;height:35px;padding:0 9px;border:1px solid #e3e7ee;border-radius:7px;font-size:10px; }
 @media(max-width:850px){.teacher-grid{grid-template-columns:1fr}.teacher-workspace{width:calc(100% - 32px)}.teacher-heading{align-items:flex-start}}
 @media(max-width:620px){.teacher-top-actions .admin-link{display:none}.teacher-api-url{max-width:145px}.teacher-metrics{grid-template-columns:repeat(2,1fr)}.teacher-session-banner{align-items:flex-start;flex-direction:column}}
+.teacher-today,.teacher-review,.teacher-analytics,.teacher-extra{margin-top:16px;overflow:hidden}
+.teacher-calendar-alert{padding:18px;color:#835d13;background:#fff7e5;font-size:13px;font-weight:700}
+.teacher-lecture-list{display:grid;gap:0}
+.teacher-lecture-card{display:grid;grid-template-columns:78px minmax(180px,1fr) auto;align-items:center;gap:16px;padding:15px 18px;border-top:1px solid #f0f2f6}
+.teacher-lecture-time{color:#353477;font-size:15px;font-weight:800}
+.teacher-lecture-time small{display:block;margin-top:3px;color:#929bad;font-size:10px;font-weight:500}
+.teacher-lecture-content h3{margin:7px 0 3px;color:#283247;font-size:13px}
+.teacher-lecture-content p{margin:0;color:#8490a1;font-size:10px}
+.teacher-inline-start{display:flex;align-items:center;gap:8px}
+.teacher-inline-start select,.teacher-inline-form select,.teacher-review select,.teacher-review input{height:38px;max-width:100%;padding:0 9px;border:1px solid #e3e7ee;border-radius:7px;background:#fff;color:#354052}
+.teacher-session-controls{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.teacher-session-controls strong{min-width:94px;font-size:18px}
+.teacher-session-controls .button-outline{border-color:#ffffff66;color:#fff}
+.teacher-live-tools{display:flex;justify-content:space-between;align-items:center;gap:12px;margin:0 0 16px}
+.teacher-pin-box{display:flex;align-items:center;gap:14px;padding:12px 16px;border:1px solid #e7e8f5;border-radius:10px;background:#f8f8ff}
+.teacher-pin-box small,.teacher-pin-box strong,.teacher-pin-box span{display:block}
+.teacher-pin-box small{color:#7771c9;font-size:9px;font-weight:800;letter-spacing:.8px}
+.teacher-pin-box strong{margin:3px 0;color:#34316f;font-size:26px;letter-spacing:5px}
+.teacher-pin-box span,.teacher-update-note{color:#8791a0;font-size:10px}
+.teacher-pin-box img{border-radius:5px;background:#fff}
+.teacher-attendance-toolbar,.teacher-tabs{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.teacher-attendance-toolbar{justify-content:space-between;padding:12px 14px}
+.teacher-attendance-toolbar input{height:36px;width:min(280px,100%);padding:0 10px;border:1px solid #e3e7ee;border-radius:7px}
+.teacher-week-grid{display:grid;min-width:800px;overflow-x:auto;border-top:1px solid #edf0f4}
+.teacher-week-cell{min-height:82px;padding:8px;border-right:1px solid #edf0f4;border-bottom:1px solid #edf0f4}
+.teacher-week-head{min-height:auto;background:#fcfcfd;color:#9099a8;font-size:9px;font-weight:800;letter-spacing:.5px}
+.teacher-week-day{display:grid;align-items:center;color:#353477;font-size:11px;font-weight:800}
+.teacher-week-lecture{display:grid;gap:4px;padding:8px;border-left:3px solid #6258e8;border-radius:5px;background:#f3f2ff;color:#33316f;font-size:10px}
+.teacher-week-lecture span,.teacher-week-lecture small{color:#7771a5;font-size:9px}
+.teacher-week-lecture.LAB{border-color:#e39136;background:#fff6e9}
+.teacher-week-lecture.EXTRA{border-color:#25a078;background:#eaf8f2}
+.teacher-week-lecture.SUBSTITUTE{border-color:#d45a72;background:#fff0f2}
+.teacher-free-slot{color:#c5cbd4}
+.teacher-tabs{margin-bottom:14px}
+.teacher-leave-panel{margin-top:18px;padding-top:16px;border-top:1px solid #edf0f4}
+.teacher-leave-panel h3{margin:0 0 12px;color:#354052;font-size:13px}
+.teacher-inline-form{display:flex;align-items:flex-end;gap:10px;flex-wrap:wrap}
+.teacher-inline-form label{display:grid;gap:6px;color:#626e80;font-size:10px;font-weight:700}
+.teacher-inline-form input,.teacher-inline-form select{min-width:210px;height:40px;padding:0 10px;border:1px solid #e3e7ee;border-radius:7px;background:#fff;color:#354052}
+.teacher-extra-confirm{margin-top:14px}
+.teacher-analytics-summary{display:flex;align-items:center;gap:18px;flex-wrap:wrap;margin:18px 0 8px;padding:12px;border-radius:8px;background:#f7f8fb;color:#6d7889;font-size:11px}
+.teacher-analytics-summary strong{color:#253149;font-size:15px}
+.teacher-defaulter td{background:#fffafa;color:#ad3e4c}
+.teacher-review-note{margin:12px 16px;color:#8490a1;font-size:11px}
+.teacher-review-actions{display:flex;justify-content:flex-end;padding:14px}
+@media(max-width:700px){.teacher-lecture-card{grid-template-columns:60px 1fr}.teacher-lecture-card>.teacher-status,.teacher-inline-start{grid-column:2}.teacher-live-tools{align-items:flex-start;flex-direction:column}.teacher-session-controls{justify-content:flex-start}.teacher-inline-form{align-items:stretch;flex-direction:column}.teacher-inline-form label,.teacher-inline-form input,.teacher-inline-form select{width:100%;min-width:0}}
